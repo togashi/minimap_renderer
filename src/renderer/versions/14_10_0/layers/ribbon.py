@@ -88,6 +88,8 @@ class LayerRibbon(LayerBase):
                         name = "phaser_laser"
                     case 52 | 53:
                         name = "shield"
+                    case 54:
+                        name = "assist"
                     case _ as solo:
                         name = SOLO_MAP.get(solo, f"unknown_{solo}")
                 if name:
